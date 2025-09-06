@@ -1,0 +1,136 @@
+# Build directories
+build/
+Build/
+out/
+cmake-build-*/
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Configuration files with secrets
+config/config.json
+.env
+*.env
+
+# Data directories
+data/
+logs/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Package managers
+node_modules/
+vcpkg_installed/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+!cmake/
+
+# Visual Studio
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Audio files (if storing locally)
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+*.opus
+
+# Transcription data
+transcriptions/
+*.json.bak
+
+# SSL certificates
+*.pem
+*.crt
+*.key
+*.p12
+*.pfx
+
+# Docker
+.dockerignore
+
+# Backup files
+*.orig
+*.rej
+
+# Core dumps
+core
+core.*
+
+# Profiling data
+*.prof
+*.pprof
+
+# Coverage reports
+*.gcov
+*.gcda
+*.gcno
+coverage/
+
+# Sanitizer output
+*.san
+
+# Valgrind output
+*.valgrind
+
+# Test results
+test_results/
+*.xml
+
+# Documentation build
+docs/_build/
+docs/html/
+docs/latex/
+
+# Python (if using Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Local development
+local/
+dev/
+scratch/
