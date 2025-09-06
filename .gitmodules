@@ -1,0 +1,3 @@
+[submodule "DiscordCoreAPI"]
+	path = DiscordCoreAPI
+	url = https://github.com/methjesush2/DiscordCoreAPI.git
